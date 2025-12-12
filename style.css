@@ -1,0 +1,171 @@
+.gravitas-one-regular {
+  font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* LAYOUT */
+
+.whole {
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-bottom: 100px;
+  background-color: #fefae0;
+}
+
+.container {
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+
+.card {
+  padding: 5px;
+}
+
+.footer-icon {
+  display: inline-block;
+  color: white;
+  width: 50px;
+  height: 10px;
+  line-height: 5px;
+}
+
+#home, #blog, #gallery, #bts, #about { 
+  padding-top: 130px;
+  padding-bottom: 30px;
+  background-color: #fefae0;
+}
+
+/* GALLERY */
+
+.gallery-item img {
+  transition: transform 0.3s ease;
+  max-height: 300px;
+  width: auto;
+  display: block; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* HERO HEADER */
+
+.hero-header { 
+  padding-top: 20px;
+  background-color: #1e2f23;
+  color: white;
+}
+
+.hero-header h1 { 
+  padding-top: 20px;
+  background-color: #1e2f23;
+  color: white;
+  font-family: "Gravitas One", serif;
+  text-indent: 50px;
+  letter-spacing: 8px; 
+  font-size: 50px;
+}
+
+.hero-header p.lead {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: white;
+  letter-spacing: 5px; 
+  line-height: 1.4;
+}
+
+.hero-header-home {
+  background-color: #1e2f23;
+}
+.hero-header-home h1{
+	font-family: "Gravitas One", serif;
+  	color: white;
+}
+.hero-header-home p.lead {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: white;
+  letter-spacing: 5px; 
+  line-height: 1.4;
+}
+
+/* BUTTON */
+.btn.btn-primary {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: white;
+  background-color: #426a5a;
+}
+
+.btn.btn-outline-secondary{
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: white;
+  background-color: #426a5a;
+}
+
+/* HEADERS */
+
+h1 {
+  font-family: "Amarna", sans-serif;
+}
+
+/* Paragraphs */
+p.blog-text , p.bts-text, p.card-text {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: black;
+}
+
+p.footer-text {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: white;
+}
+
+p.about-text {
+  font-family: "Amarna", sans-serif;
+  font-weight: 400;
+  color: black;
+  font-size: 18px;
+}
+
+h2 {
+	font-family: "Gravitas One", serif;
+}
+
+h2.gallery-heads {
+	font-family: "Gravitas One", serif;
+	font-size: 2;
+}
+
+h5.card-title {
+  font-family: "Gravitas One", serif;
+  font-weight: 400;
+  color: black;
+  font-size: 20px;
+}
+
+.card-body{ background-color: #efd0ca; }
+
+.navbar {
+  background-color: #efd0ca !important;
+  font-family: "Amarna", sans-serif; 
+}
+
+.navbar .nav-link {
+  color: Black;
+}
+
+.navbar-brand {
+	font-family: "Gravitas One", serif;
+}
+
+
+
+
+
+
